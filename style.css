@@ -1,0 +1,33 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: blue;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+      text-align: center;
+}
+
+
+.hide{
+    display: none;
+}    
+.correct{
+    background-color: green;
+    border: 1px solid black;
+}
+.wrong{
+   background-color: red;
+    border: 1px solid black;
+}
+
+button{
+    padding: 20px;
+  background-color: black;
+  color: white;
+  border: 3px solid white;
+  font-size: 20px;
+    
+}
